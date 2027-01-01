@@ -167,7 +167,7 @@ def generate_review_thread(matches: list, team_info: dict, standings: dict) -> l
             'home_score': home_score,
             'away_score': away_score,
             'game_no': game_no,
-            'link': f"https://alhockey.fans/schedule/{game_no}?lang=jp&season={TARGET_SEASON}"
+            'link': f"https://alhockey.vercel.app/schedule/{game_no}?lang=jp&season={TARGET_SEASON}"
         })
     
     standings_text = format_standings_jp(team_info, standings)
@@ -298,7 +298,7 @@ def generate_preview_thread(matches: list, team_info: dict, standings: dict) -> 
             'home_rank': home_rank,
             'away_rank': away_rank,
             'game_no': game_no,
-            'link': f"https://alhockey.fans/schedule/{game_no}?lang=jp&season={TARGET_SEASON}"
+            'link': f"https://alhockey.vercel.app/schedule/{game_no}?lang=jp&season={TARGET_SEASON}"
         })
     
     standings_text = format_standings_jp(team_info, standings)

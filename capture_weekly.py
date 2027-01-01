@@ -118,12 +118,12 @@ def capture_page(url: str, filename: str) -> str:
 def capture_weekly_stats() -> list[str]:
     """주간 통계 이미지 2장 캡처 (골/어시스트)"""
     images = []
-    images.append(capture_page(f"https://alhockey.fans/instagram/weekly-stats?season={TARGET_SEASON}", "weekly_stats.png"))
-    images.append(capture_page(f"https://alhockey.fans/instagram/weekly-stats?type=assist&season={TARGET_SEASON}", "weekly_stats_assist.png"))
+    images.append(capture_page(f"https://alhockey.vercel.app/instagram/weekly-stats?season={TARGET_SEASON}", "weekly_stats.png"))
+    images.append(capture_page(f"https://alhockey.vercel.app/instagram/weekly-stats?type=assist&season={TARGET_SEASON}", "weekly_stats_assist.png"))
     return images
 
 def capture_standings() -> str:
-    return capture_page(f"https://alhockey.fans/instagram/standings?season={TARGET_SEASON}", "standings.png")
+    return capture_page(f"https://alhockey.vercel.app/instagram/standings?season={TARGET_SEASON}", "standings.png")
 
 
 # =============================================================================

@@ -224,8 +224,8 @@ alih-batch/
 **목적**: 인스타그램용 경기 Preview/Result 이미지 캡처 및 AI 멘트 생성
 
 **데이터 소스**: 
-- `https://alhockey.fans/instagram/preview?game_no={game_no}` (Preview)
-- `https://alhockey.fans/instagram/score?game_no={game_no}` (Result)
+- `https://alhockey.vercel.app/instagram/preview?game_no={game_no}` (Preview)
+- `https://alhockey.vercel.app/instagram/score?game_no={game_no}` (Result)
 
 **실행 주기**: 매일 21:00 KST (GitHub Actions: `capture-instagram.yaml`)
 
@@ -285,7 +285,7 @@ alih-batch/
 1. `alih_schedule`에서 지난/다음 주 경기 조회
 2. `alih_teams`에서 일본어 팀명 조회
 3. Groq AI로 일본어 컨텐츠 생성
-4. 경기별 링크 포함: `https://alhockey.fans/schedule/{game_no}?lang=jp`
+4. 경기별 링크 포함: `https://alhockey.vercel.app/schedule/{game_no}?lang=jp`
 5. Slack Webhook으로 컨텐츠 전송 (복사하여 X에 게시)
 
 **컨텐츠 유형**:

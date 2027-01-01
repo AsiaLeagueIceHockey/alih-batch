@@ -185,7 +185,7 @@ def capture_match_result(match: dict) -> str:
         )
         page = context.new_page()
         
-        target_url = f"https://alhockey.fans/instagram/score?game_no={game_no}&season={TARGET_SEASON}"
+        target_url = f"https://alhockey.vercel.app/instagram/score?game_no={game_no}&season={TARGET_SEASON}"
         print(f"📡 [Result] 캡처 중: {target_url}")
         page.goto(target_url)
         page.wait_for_timeout(5000)  # 로고 등 로딩 대기
@@ -213,7 +213,7 @@ def capture_match_preview(match: dict) -> str:
         )
         page = context.new_page()
         
-        target_url = f"https://alhockey.fans/instagram/preview?game_no={game_no}&season={TARGET_SEASON}"
+        target_url = f"https://alhockey.vercel.app/instagram/preview?game_no={game_no}&season={TARGET_SEASON}"
         print(f"📡 [Preview] 캡처 중: {target_url}")
         page.goto(target_url)
         page.wait_for_timeout(5000)  # 로고 등 로딩 대기
@@ -251,7 +251,7 @@ def capture_match_goals(match: dict) -> list[str]:
         page = context.new_page()
         
         for page_num in range(1, total_pages + 1):
-            target_url = f"https://alhockey.fans/instagram/goals?game_no={game_no}&page={page_num}&season={TARGET_SEASON}"
+            target_url = f"https://alhockey.vercel.app/instagram/goals?game_no={game_no}&page={page_num}&season={TARGET_SEASON}"
             print(f"📡 [Goals] 캡처 중: {target_url}")
             page.goto(target_url)
             page.wait_for_timeout(5000)
